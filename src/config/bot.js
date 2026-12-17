@@ -24,7 +24,7 @@ export const botConfig = {
     activities: [
       {
         name: "Custom Status", // required by Discord API, not shown in the client
-        state: "stalking",     // this is what people actually see
+        state: "What r u doing here stalking me? :)",     // this is what people actually see
         type: 4,               // Custom
       },
     ],
@@ -161,36 +161,36 @@ export const botConfig = {
   economy: {
     currency: {
       // Currency display name.
-      name: "coins",
+      name: "credits",
       // Plural display name.
-      namePlural: "coins",
+      namePlural: "credits",
       // Currency symbol shown in balances.
-      symbol: "$",
+      symbol: "C$",
     },
 
     // Starting balance for new users.
     startingBalance: 0,
 
     // Maximum bank amount before upgrades (if upgrades are used).
-    baseBankCapacity: 100000,
+    baseBankCapacity: 1000000,
 
     // Daily reward amount.
     dailyAmount: 100,
 
     // Work command random payout range.
-    workMin: 10,
-    workMax: 100,
+    workMin: 25,
+    workMax: 150,
 
     // Beg command random payout range.
-    begMin: 5,
+    begMin: 15,
     begMax: 50,
 
     // Command cooldowns (milliseconds).
     cooldowns: {
       daily: 24 * 60 * 60 * 1000,
       work: 60 * 60 * 1000,
-      crime: 2 * 60 * 60 * 1000,
-      rob: 4 * 60 * 60 * 1000,
+      crime: 60 * 60 * 60 * 1000,
+      rob: 60 * 60 * 60 * 1000,
     },
 
     // Chance to succeed when robbing (0.4 = 40%).
@@ -437,8 +437,7 @@ export const botConfig = {
     noPermission: "You do not have permission to use this command.",
     cooldownActive: "Please wait {time} before using this command again.",
     errorOccurred: "An error occurred while executing this command.",
-    missingPermissions:
-      "I am missing required permissions to perform this action.",
+    missingPermissions: "I am missing required permissions to perform this action.",
     commandDisabled: "This command has been disabled.",
     maintenanceMode: "The bot is currently in maintenance mode.",
   },
