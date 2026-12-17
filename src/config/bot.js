@@ -188,9 +188,9 @@ export const botConfig = {
     // Command cooldowns (milliseconds).
     cooldowns: {
       daily: 24 * 60 * 60 * 1000,
-      work: 60 * 60 * 1000,
-      crime: 60 * 60 * 60 * 1000,
-      rob: 60 * 60 * 60 * 1000,
+      work: 2 * 60 * 1000,
+      crime: 30 * 60 * 60 * 1000,
+      rob: 15 * 60 * 60 * 1000,
     },
 
     // Chance to succeed when robbing (0.4 = 40%).
